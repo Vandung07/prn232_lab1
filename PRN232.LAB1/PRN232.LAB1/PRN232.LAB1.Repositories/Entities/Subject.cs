@@ -1,0 +1,11 @@
+namespace PRN232.LAB1.Repositories.Entities;
+
+public sealed class Subject
+{
+    public int SubjectId { get; set; }
+    public string SubjectCode { get; set; } = string.Empty;
+    public string SubjectName { get; set; } = string.Empty;
+    public int Credit { get; set; }
+
+    public ICollection<Course> Courses { get; set; } = new List<Course>();
+}

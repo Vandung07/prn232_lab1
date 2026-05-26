@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/PRN232.LAB1.API.props" />
+</Project>

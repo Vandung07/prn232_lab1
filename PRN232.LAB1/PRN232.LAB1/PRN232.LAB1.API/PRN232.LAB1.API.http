@@ -1,0 +1,16 @@
+@PRN232.LAB1.API_HostAddress = http://localhost:5166
+
+GET {{PRN232.LAB1.API_HostAddress}}/api/students?search=nguyen&sort=fullName,-dateOfBirth&page=1&size=10&fields=studentId,fullName,email&expand=enrollments,course
+Accept: application/json
+
+###
+
+GET {{PRN232.LAB1.API_HostAddress}}/api/enrollments?search=active&sort=-enrollDate&page=1&size=20&fields=enrollmentId,status&expand=student,course
+Accept: application/json
+
+###
+
+GET {{PRN232.LAB1.API_HostAddress}}/api/students/1
+Accept: application/json
+
+###

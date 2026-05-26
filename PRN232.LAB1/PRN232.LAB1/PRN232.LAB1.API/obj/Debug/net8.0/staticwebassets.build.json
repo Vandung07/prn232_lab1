@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "F2+rPDS2SZ98gS+tRpL6YuKb+bLyuY5tuXEzvykNhxQ=",
+  "Source": "PRN232.LAB1.API",
+  "BasePath": "_content/PRN232.LAB1.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

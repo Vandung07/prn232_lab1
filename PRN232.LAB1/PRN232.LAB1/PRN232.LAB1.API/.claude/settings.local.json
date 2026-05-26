@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/alex/Documents/code_c#/PRN232.LAB1/**)",
+      "Bash(dotnet build *)"
+    ]
+  }
+}
